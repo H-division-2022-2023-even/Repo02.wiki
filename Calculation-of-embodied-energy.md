@@ -6,4 +6,3 @@
 |open small|Acrylic sheet|0.04x0.04x0.004|0.00748|117MJ/kg|0.87516|
 |closed small|Acrylic sheet|0.032x0.032x0.004|0.004792|117MJ/kg|0.56066|
 |closed side|Acrylic sheet|0.040x0.2x0.004|0.03744|117MJ/kg|4.38048|
-|Foam board|Foam board|0.01x1.219|--------|------|--|
