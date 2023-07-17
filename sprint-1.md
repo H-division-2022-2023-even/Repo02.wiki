@@ -1,0 +1,10 @@
+# PHYSICAL IMPLIMENTATION
+## Sprint 1
+
+
+
+
+
+
+
+
